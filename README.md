@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-45-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-46-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -59,6 +59,7 @@
 | 43 | [前缀缓存：相同的系统提示词，为什么只算一次就够了？](articles/43-prefix-caching.md) | 相同的系统提示词算一次就够了吗？块级哈希链和基数树怎么找到最长可复用前缀？ |
 | 44 | [Chunked Prefill：长提示词怎么插队而不堵住正在生成的请求](articles/44-chunked-prefill.md) | 长提示词的 prefill 为什么会让正在生成的请求集体卡住？分块之后每对打分恰好算一次、结果为什么严格不变？ |
 | 45 | [PD 分离：prefill 和 decode 为什么要分到不同机器上](articles/45-prefill-decode-disaggregation.md) | prefill 和 decode 混跑为什么互相伤害？分到两个 GPU 池后，每卡 goodput 为什么能提高约 2 倍？ |
+| 46 | [Mooncake 与 KV 缓存池化：KV 缓存为什么不该只属于一个请求](articles/46-mooncake-kv-cache-pooling.md) | KV 缓存从请求的私有财产变成集群的共享资产后，命中一半前缀时 TTFT 能省多少、SSD 层什么时候才划算？ |
 
 ## 第一篇的阅读路线
 
