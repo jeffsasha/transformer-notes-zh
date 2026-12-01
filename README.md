@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-47-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-48-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -61,6 +61,7 @@
 | 45 | [PD 分离：prefill 和 decode 为什么要分到不同机器上](articles/45-prefill-decode-disaggregation.md) | prefill 和 decode 混跑为什么互相伤害？分到两个 GPU 池后，每卡 goodput 为什么能提高约 2 倍？ |
 | 46 | [Mooncake 与 KV 缓存池化：KV 缓存为什么不该只属于一个请求](articles/46-mooncake-kv-cache-pooling.md) | KV 缓存从请求的私有财产变成集群的共享资产后，命中一半前缀时 TTFT 能省多少、SSD 层什么时候才划算？ |
 | 47 | [推理的排队论：请求一多，延迟为什么非线性上涨](articles/47-queueing-theory-for-llm-serving.md) | 利用率从 70% 涨到 90%，平均等待为什么不是涨 30% 而是涨近 4 倍？Little's Law 与 M/M/1 怎么算这笔账？ |
+| 48 | [KV 缓存淘汰：H2O 与 SnapKV——哪些 token 的 KV 可以扔掉](articles/48-kv-cache-eviction-h2o-snapkv.md) | 注意力分数早就投了票：留住 heavy hitter 与观测窗口选出的关键 token，KV 缓存能压到多小、代价又是什么？ |
 
 ## 第一篇的阅读路线
 
