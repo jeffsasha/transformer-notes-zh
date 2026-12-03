@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-49-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-50-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -63,6 +63,7 @@
 | 47 | [推理的排队论：请求一多，延迟为什么非线性上涨](articles/47-queueing-theory-for-llm-serving.md) | 利用率从 70% 涨到 90%，平均等待为什么不是涨 30% 而是涨近 4 倍？Little's Law 与 M/M/1 怎么算这笔账？ |
 | 48 | [KV 缓存淘汰：H2O 与 SnapKV——哪些 token 的 KV 可以扔掉](articles/48-kv-cache-eviction-h2o-snapkv.md) | 注意力分数早就投了票：留住 heavy hitter 与观测窗口选出的关键 token，KV 缓存能压到多小、代价又是什么？ |
 | 49 | [TTFT 与 TPOT：推理延迟到底花在了哪里](articles/49-ttft-tpot-latency-breakdown.md) | prefill 是算力瓶颈、decode 是显存瓶颈，batch 变大时吞吐与延迟各怎么变？ |
+| 50 | [Goodput 与 SLO 达成率：推理的好坏到底怎么量](articles/50-goodput-and-slo-attainment.md) | 只报吞吐会骗人：goodput 是落在 SLO 框里的请求速率，峰值出现在哪里？ |
 
 ## 第一篇的阅读路线
 
