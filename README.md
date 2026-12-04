@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-50-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-51-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -64,6 +64,7 @@
 | 48 | [KV 缓存淘汰：H2O 与 SnapKV——哪些 token 的 KV 可以扔掉](articles/48-kv-cache-eviction-h2o-snapkv.md) | 注意力分数早就投了票：留住 heavy hitter 与观测窗口选出的关键 token，KV 缓存能压到多小、代价又是什么？ |
 | 49 | [TTFT 与 TPOT：推理延迟到底花在了哪里](articles/49-ttft-tpot-latency-breakdown.md) | prefill 是算力瓶颈、decode 是显存瓶颈，batch 变大时吞吐与延迟各怎么变？ |
 | 50 | [Goodput 与 SLO 达成率：推理的好坏到底怎么量](articles/50-goodput-and-slo-attainment.md) | 只报吞吐会骗人：goodput 是落在 SLO 框里的请求速率，峰值出现在哪里？ |
+| 51 | [KV 缓存量化：把 K、V 压到 4-bit，为什么精度不崩？](articles/51-kv-cache-quantization.md) | K 按通道、V 按 token 量化，为什么精度不崩？误差被 softmax 与加权平均兜住了多少？ |
 
 ## 第一篇的阅读路线
 
@@ -77,3 +78,4 @@
 - 区分直觉、严格推导和需要实验验证的结论。
 - 保持符号和向量方向一致。
 - 优先引用原始论文；欢迎通过 Issue 指出错误或提出问题。
+
