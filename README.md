@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-51-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-52-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -65,6 +65,7 @@
 | 49 | [TTFT 与 TPOT：推理延迟到底花在了哪里](articles/49-ttft-tpot-latency-breakdown.md) | prefill 是算力瓶颈、decode 是显存瓶颈，batch 变大时吞吐与延迟各怎么变？ |
 | 50 | [Goodput 与 SLO 达成率：推理的好坏到底怎么量](articles/50-goodput-and-slo-attainment.md) | 只报吞吐会骗人：goodput 是落在 SLO 框里的请求速率，峰值出现在哪里？ |
 | 51 | [KV 缓存量化：把 K、V 压到 4-bit，为什么精度不崩？](articles/51-kv-cache-quantization.md) | K 按通道、V 按 token 量化，为什么精度不崩？误差被 softmax 与加权平均兜住了多少？ |
+| 52 | [注意力稀疏化：长上下文里，大部分注意力分数真的可以扔掉吗？](articles/52-attention-sparsity.md) | 扔掉 90% 的注意力分数，输出误差能被丢掉的权重质量 δ 兜住吗？静态模式与动态选择各适合谁？ |
 
 ## 第一篇的阅读路线
 
