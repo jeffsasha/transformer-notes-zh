@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-54-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-55-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -68,6 +68,7 @@
 | 52 | [注意力稀疏化：长上下文里，大部分注意力分数真的可以扔掉吗？](articles/52-attention-sparsity.md) | 扔掉 90% 的注意力分数，输出误差能被丢掉的权重质量 δ 兜住吗？静态模式与动态选择各适合谁？ |
 | 53 | [KV 缓存卸载：显存不够时，把 KV 搬到 CPU 和 SSD 去](articles/53-kv-cache-offloading.md) | decode 每步都要读全部 KV，搬到 CPU/SSD 后传输时间怎么藏？ |
 | 54 | [分词与 BPE：模型是怎么把文字切成 token 的？](articles/54-tokenization-and-bpe.md) | 模型看到的不是字、不是词——BPE 是怎么从语料里学出一套切分规则的？ |
+| 55 | [Unigram 与 WordPiece：BPE 之外的两种分词路线](articles/55-unigram-and-wordpiece.md) | BPE 按频率合并、WordPiece 按似然增益合并、Unigram 从大词表往小剪——三种分词路线的目标函数各是什么？ |
 
 ## 第一篇的阅读路线
 
