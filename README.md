@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-55-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-56-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -69,6 +69,7 @@
 | 53 | [KV 缓存卸载：显存不够时，把 KV 搬到 CPU 和 SSD 去](articles/53-kv-cache-offloading.md) | decode 每步都要读全部 KV，搬到 CPU/SSD 后传输时间怎么藏？ |
 | 54 | [分词与 BPE：模型是怎么把文字切成 token 的？](articles/54-tokenization-and-bpe.md) | 模型看到的不是字、不是词——BPE 是怎么从语料里学出一套切分规则的？ |
 | 55 | [Unigram 与 WordPiece：BPE 之外的两种分词路线](articles/55-unigram-and-wordpiece.md) | BPE 按频率合并、WordPiece 按似然增益合并、Unigram 从大词表往小剪——三种分词路线的目标函数各是什么？ |
+| 56 | [词向量与 Embedding：token id 是怎么变成向量的？](articles/56-token-embedding.md) | token id 只是编号，查表得到的向量才是模型的输入——embedding 的语义从哪来、输出端为什么能复用同一张表？ |
 
 ## 第一篇的阅读路线
 
