@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-56-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-57-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -70,6 +70,7 @@
 | 54 | [分词与 BPE：模型是怎么把文字切成 token 的？](articles/54-tokenization-and-bpe.md) | 模型看到的不是字、不是词——BPE 是怎么从语料里学出一套切分规则的？ |
 | 55 | [Unigram 与 WordPiece：BPE 之外的两种分词路线](articles/55-unigram-and-wordpiece.md) | BPE 按频率合并、WordPiece 按似然增益合并、Unigram 从大词表往小剪——三种分词路线的目标函数各是什么？ |
 | 56 | [词向量与 Embedding：token id 是怎么变成向量的？](articles/56-token-embedding.md) | token id 只是编号，查表得到的向量才是模型的输入——embedding 的语义从哪来、输出端为什么能复用同一张表？ |
+| 57 | [残差流视角：每一层到底在改写什么？](articles/57-residual-stream.md) | 每一层只往残差流里加一个修正量——最终 logit 能逐项归因到每一层的写入吗？logit lens 又为什么只是近似？ |
 
 ## 第一篇的阅读路线
 
