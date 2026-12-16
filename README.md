@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-60-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-61-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -74,6 +74,7 @@
 | 58 | [叠加与稀疏特征：$d_{\text{model}}$ 装不下所有概念，模型是怎么挤的？](articles/58-superposition-and-sparse-features.md) | 特征数远多于维度数时，非正交方向为什么挤得下？稀疏性如何替干扰付账，SAE 又怎么把特征拆回来？ |
 | 59 | [归纳头：模型是怎么在上下文里学会复制的？](articles/59-induction-heads-in-context-learning.md) | 看到 `[A][B] … [A]` 就预测 `[B]`——为什么一个头不够，必须两个头跨两层复合？ |
 | 60 | [Logit Lens：把每一层的残差流直接读成预测，会看到什么？](articles/60-logit-lens.md) | 中间层残差流借用最终解码器读出的分布，几分是模型真在想、几分是透镜畸变？ |
+| 61 | [探针与因果干预：读得出信息，不等于模型在用它](articles/61-probes-and-causal-intervention.md) | 探针证明信息存在、干预证明信息被使用——选择性、消融与激活修补恢复率各能证明什么？ |
 
 ## 第一篇的阅读路线
 
