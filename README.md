@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-63-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-64-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -77,6 +77,7 @@
 | 61 | [探针与因果干预：读得出信息，不等于模型在用它](articles/61-probes-and-causal-intervention.md) | 探针证明信息存在、干预证明信息被使用——选择性、消融与激活修补恢复率各能证明什么？ |
 | 62 | [稀疏自编码器（SAE）：把叠加在一起的特征拆开](articles/62-sparse-autoencoders.md) | 过完备字典加稀疏激活，怎么把叠加的特征拆成可读方向？拆得开为什么不等于拆得对？ |
 | 63 | [激活操控（Steering）：沿一个方向推残差流，行为为什么会变？](articles/63-activation-steering.md) | 均值差分怎么估出行为方向？推多大幅度、推哪一层，为什么太小没用、太大崩坏？ |
+| 64 | [电路发现：把一个行为拆成一小张计算图](articles/64-circuit-discovery.md) | 一个行为是哪些组件接力完成的？逐边修补、ACDC 与梯度归因怎么找出这张子图，又凭什么说它可信？ |
 
 ## 第一篇的阅读路线
 
