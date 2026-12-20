@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-64-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-65-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -78,6 +78,7 @@
 | 62 | [稀疏自编码器（SAE）：把叠加在一起的特征拆开](articles/62-sparse-autoencoders.md) | 过完备字典加稀疏激活，怎么把叠加的特征拆成可读方向？拆得开为什么不等于拆得对？ |
 | 63 | [激活操控（Steering）：沿一个方向推残差流，行为为什么会变？](articles/63-activation-steering.md) | 均值差分怎么估出行为方向？推多大幅度、推哪一层，为什么太小没用、太大崩坏？ |
 | 64 | [电路发现：把一个行为拆成一小张计算图](articles/64-circuit-discovery.md) | 一个行为是哪些组件接力完成的？逐边修补、ACDC 与梯度归因怎么找出这张子图，又凭什么说它可信？ |
+| 65 | [跨层转码器与归因图：把特征连成一张可审计的图](articles/65-cross-layer-transcoders-and-attribution-graphs.md) | SAE 拆开了特征，特征之间怎么接力？跨层转码器如何把影响算成带权重的边，误差节点又占了多少未解释部分？ |
 
 ## 第一篇的阅读路线
 
