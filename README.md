@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-65-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-66-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -79,6 +79,7 @@
 | 63 | [激活操控（Steering）：沿一个方向推残差流，行为为什么会变？](articles/63-activation-steering.md) | 均值差分怎么估出行为方向？推多大幅度、推哪一层，为什么太小没用、太大崩坏？ |
 | 64 | [电路发现：把一个行为拆成一小张计算图](articles/64-circuit-discovery.md) | 一个行为是哪些组件接力完成的？逐边修补、ACDC 与梯度归因怎么找出这张子图，又凭什么说它可信？ |
 | 65 | [跨层转码器与归因图：把特征连成一张可审计的图](articles/65-cross-layer-transcoders-and-attribution-graphs.md) | SAE 拆开了特征，特征之间怎么接力？跨层转码器如何把影响算成带权重的边，误差节点又占了多少未解释部分？ |
+| 66 | [MLP 的键-值记忆：前馈网络到底在存什么？](articles/66-mlp-key-value-memory.md) | MLP 输出恒等于值向量的加权和——键是模式探测器、值是续写分布，这幅图景哪些是恒等式、哪些是经验证据？ROME 的秩一编辑又凭什么不碰坏别的事实？ |
 
 ## 第一篇的阅读路线
 
