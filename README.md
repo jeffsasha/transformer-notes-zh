@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-67-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-68-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -81,6 +81,7 @@
 | 65 | [跨层转码器与归因图：把特征连成一张可审计的图](articles/65-cross-layer-transcoders-and-attribution-graphs.md) | SAE 拆开了特征，特征之间怎么接力？跨层转码器如何把影响算成带权重的边，误差节点又占了多少未解释部分？ |
 | 66 | [MLP 的键-值记忆：前馈网络到底在存什么？](articles/66-mlp-key-value-memory.md) | MLP 输出恒等于值向量的加权和——键是模式探测器、值是续写分布，这幅图景哪些是恒等式、哪些是经验证据？ROME 的秩一编辑又凭什么不碰坏别的事实？ |
 | 67 | [Grokking：训练集早已背完，泛化为什么姗姗来迟？](articles/67-grokking-delayed-generalization.md) | 训练准确率 100% 之后很久验证准确率才跃升——背诵与规则两套解如何此消彼长，权重衰减又在推什么？ |
+| 68 | [涌现能力：能力跃变是真的，还是度量方式制造的幻影？](articles/68-emergent-abilities-or-metric-artifact.md) | 精确匹配的 $p^L$ 与阈值评分如何把平滑进步压成跃变？换连续度量后，跃变还在吗？ |
 
 ## 第一篇的阅读路线
 
