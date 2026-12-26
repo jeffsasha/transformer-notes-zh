@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-68-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-69-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -82,6 +82,7 @@
 | 66 | [MLP 的键-值记忆：前馈网络到底在存什么？](articles/66-mlp-key-value-memory.md) | MLP 输出恒等于值向量的加权和——键是模式探测器、值是续写分布，这幅图景哪些是恒等式、哪些是经验证据？ROME 的秩一编辑又凭什么不碰坏别的事实？ |
 | 67 | [Grokking：训练集早已背完，泛化为什么姗姗来迟？](articles/67-grokking-delayed-generalization.md) | 训练准确率 100% 之后很久验证准确率才跃升——背诵与规则两套解如何此消彼长，权重衰减又在推什么？ |
 | 68 | [涌现能力：能力跃变是真的，还是度量方式制造的幻影？](articles/68-emergent-abilities-or-metric-artifact.md) | 精确匹配的 $p^L$ 与阈值评分如何把平滑进步压成跃变？换连续度量后，跃变还在吗？ |
+| 69 | [双下降：参数越多、过拟合越轻，经典偏差-方差曲线为什么失效？](articles/69-double-descent.md) | 测试误差为什么先降、再冲到峰值、然后又降？插值阈值处方差为什么发散，越过之后最小范数解又如何把方差压回去？ |
 
 ## 第一篇的阅读路线
 
