@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-69-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-70-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -83,6 +83,7 @@
 | 67 | [Grokking：训练集早已背完，泛化为什么姗姗来迟？](articles/67-grokking-delayed-generalization.md) | 训练准确率 100% 之后很久验证准确率才跃升——背诵与规则两套解如何此消彼长，权重衰减又在推什么？ |
 | 68 | [涌现能力：能力跃变是真的，还是度量方式制造的幻影？](articles/68-emergent-abilities-or-metric-artifact.md) | 精确匹配的 $p^L$ 与阈值评分如何把平滑进步压成跃变？换连续度量后，跃变还在吗？ |
 | 69 | [双下降：参数越多、过拟合越轻，经典偏差-方差曲线为什么失效？](articles/69-double-descent.md) | 测试误差为什么先降、再冲到峰值、然后又降？插值阈值处方差为什么发散，越过之后最小范数解又如何把方差压回去？ |
+| 70 | [隐式正则化：没加正则项，梯度下降为什么自己挑了最平滑的解？](articles/70-implicit-regularization.md) | 插值解有无穷多个，梯度下降为什么偏偏落在离初始化最近、范数最小的那一个？这个「简单」又是谁定义的？ |
 
 ## 第一篇的阅读路线
 
