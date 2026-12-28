@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-70-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-71-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -84,6 +84,7 @@
 | 68 | [涌现能力：能力跃变是真的，还是度量方式制造的幻影？](articles/68-emergent-abilities-or-metric-artifact.md) | 精确匹配的 $p^L$ 与阈值评分如何把平滑进步压成跃变？换连续度量后，跃变还在吗？ |
 | 69 | [双下降：参数越多、过拟合越轻，经典偏差-方差曲线为什么失效？](articles/69-double-descent.md) | 测试误差为什么先降、再冲到峰值、然后又降？插值阈值处方差为什么发散，越过之后最小范数解又如何把方差压回去？ |
 | 70 | [隐式正则化：没加正则项，梯度下降为什么自己挑了最平滑的解？](articles/70-implicit-regularization.md) | 插值解有无穷多个，梯度下降为什么偏偏落在离初始化最近、范数最小的那一个？这个「简单」又是谁定义的？ |
+| 71 | [彩票假说：大网络里藏着一个一开始就能单独训练的小网络吗？](articles/71-lottery-ticket-hypothesis.md) | 子网络回滚到原始初始值还能训练出来，靠的是结构还是初始值？两个对照实验各排除了什么？ |
 
 ## 第一篇的阅读路线
 
