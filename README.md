@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-72-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-73-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -86,6 +86,7 @@
 | 70 | [隐式正则化：没加正则项，梯度下降为什么自己挑了最平滑的解？](articles/70-implicit-regularization.md) | 插值解有无穷多个，梯度下降为什么偏偏落在离初始化最近、范数最小的那一个？这个「简单」又是谁定义的？ |
 | 71 | [彩票假说：大网络里藏着一个一开始就能单独训练的小网络吗？](articles/71-lottery-ticket-hypothesis.md) | 子网络回滚到原始初始值还能训练出来，靠的是结构还是初始值？两个对照实验各排除了什么？ |
 | 72 | [神经正切核（NTK）：无限宽时，神经网络为什么变成核方法？](articles/72-neural-tangent-kernel.md) | 宽度无穷时核为什么冻结在初始化？$\dot f = -K_\infty(f-y)$ 如何让训练等价于核回归，懒惰训练又为什么解释不了特征学习？ |
+| 73 | [μP 与特征学习：宽度变大时，学习率为什么要跟着缩放？](articles/73-mup-and-feature-learning.md) | 宽度变大时，学习率为什么要跟着缩放？ |
 
 ## 第一篇的阅读路线
 
