@@ -1,7 +1,7 @@
 # Transformer 中文笔记
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-73-brightgreen" alt="articles published">
+  <img src="https://img.shields.io/badge/articles-74-brightgreen" alt="articles published">
   <img src="https://img.shields.io/badge/new_article-daily-blue" alt="one new article every day">
   <img src="https://img.shields.io/badge/status-active-success" alt="series active">
 </p>
@@ -87,6 +87,7 @@
 | 71 | [彩票假说：大网络里藏着一个一开始就能单独训练的小网络吗？](articles/71-lottery-ticket-hypothesis.md) | 子网络回滚到原始初始值还能训练出来，靠的是结构还是初始值？两个对照实验各排除了什么？ |
 | 72 | [神经正切核（NTK）：无限宽时，神经网络为什么变成核方法？](articles/72-neural-tangent-kernel.md) | 宽度无穷时核为什么冻结在初始化？$\dot f = -K_\infty(f-y)$ 如何让训练等价于核回归，懒惰训练又为什么解释不了特征学习？ |
 | 73 | [μP 与特征学习：宽度变大时，学习率为什么要跟着缩放？](articles/73-mup-and-feature-learning.md) | 宽度变大时，学习率为什么要跟着缩放？ |
+| 74 | [深度缩放：层数翻倍时，残差分支为什么要除以 $`\sqrt{L}`$？](articles/74-depth-scaling-residual-branch.md) | $`L`$ 个分支往残差流里叠加，随机求和涨 $`\sqrt{L}`$、同向更新涨 $`L`$——分支乘子与 Adam 学习率为什么各除以 $`\sqrt{L}`$，压到 $`1/L`$ 又为什么丢了特征多样性？ |
 
 ## 第一篇的阅读路线
 
